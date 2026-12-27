@@ -1,7 +1,5 @@
 # CAD Portfolio 
 
-LinkedIn: https://www.linkedin.com/in/abhishek-j-2549a3241
-
 This repository contains CAD models and portfolio documents for two design projects.
 
 ## Cryogenic Check Valve Assembly
