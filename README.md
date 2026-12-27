@@ -1,8 +1,4 @@
-# CAD Portfolio — Abhishek J
-
-**Abhishek J**
-
-Mechanical Engineering | NASA L'SPACE Structures Lead
+# CAD Portfolio 
 
 LinkedIn: https://www.linkedin.com/in/abhishek-j-2549a3241
 
