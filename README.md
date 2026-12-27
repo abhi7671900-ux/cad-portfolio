@@ -1,4 +1,4 @@
-# CAD Portfolio 
+# CAD Portfolio
 
 This repository contains CAD models and portfolio documents for two design projects.
 
@@ -30,11 +30,4 @@ Files:
 
 ## Scope note
 
-This is design and FEA (finite element analysis) work. These designs are not flight-qualified, and the hardware has not been printed or hot-fired.
-
-## Automated Biometrics Reminder System
-
-A Python/Twilio scheduled SMS reminder system.
-
-- Research paper: [Automated Biometrics Reminder System (Research Paper).pdf](Automated%20Biometrics%20Reminder%20System%20%28Research%20Paper%29.pdf)
-- Authors: Jalapathi Abhishek, Buddi Maanyatha, Bhimavarapu Nihal
+This is design and FEA (finite element analysis) work. These designs are not flight-qualified, and they are not certified manufacturing or flight hardware. No hot-fire, pressure, or cryogenic test results are claimed here.
