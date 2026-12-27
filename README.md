@@ -31,3 +31,10 @@ Files:
 ## Scope note
 
 This is design and FEA (finite element analysis) work. These designs are not flight-qualified, and the hardware has not been printed or hot-fired.
+
+## Automated Biometrics Reminder System
+
+A Python/Twilio scheduled SMS reminder system.
+
+- Research paper: [Automated Biometrics Reminder System (Research Paper).pdf](Automated%20Biometrics%20Reminder%20System%20%28Research%20Paper%29.pdf)
+- Authors: Jalapathi Abhishek, Buddi Maanyatha, Bhimavarapu Nihal
