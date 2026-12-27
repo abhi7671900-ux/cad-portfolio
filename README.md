@@ -1,6 +1,6 @@
 # CAD Portfolio — Abhishek J
 
-**Abhishek J** — Bengaluru
+**Abhishek J**
 
 Mechanical Engineering | NASA L'SPACE Structures Lead
 
