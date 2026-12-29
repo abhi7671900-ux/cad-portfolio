@@ -1,7 +1,7 @@
 # CAD Portfolio — Abhishek J
 
 **Abhishek J**, Bengaluru, India.
-B.Tech Mechanical Engineering (pursuing), second year / 4th semester, Christ University, Kengeri, Bengaluru.
+B.Tech Mechanical Engineering, Christ University, Kengeri, Bengaluru (first year completed; currently on a gap year).
 
 Contact: abhi7671900@gmail.com · [LinkedIn](https://www.linkedin.com/in/abhishek-j-2549a3241)
 
