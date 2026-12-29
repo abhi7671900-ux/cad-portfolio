@@ -18,7 +18,7 @@ DN15 bolted-flange, elastomer-free check valve for cryogenic service on a 90–3
 
 ## 5 kN-Class Regeneratively Cooled Thrust Chamber
 
-Inconel 718 LPBF design with 36 axial cooling channels, counter-flow manifolds, a bolted injector plate and a 12-bolt flange. 53 instances, 6.72 kg, chamber pressure basis 3.0 MPa (30 bar).
+LOX/methane design basis, 30 bar (3.0 MPa) chamber pressure. Inconel 718 LPBF design with 36 axial cooling channels, counter-flow manifolds, a bolted injector plate and a 12-bolt flange. 53 instances, 6.72 kg.
 
 - Structural check so far: one **cold, pressure-only CalculiX FEA** on the chamber body (3.0 MPa internal pressure, flange fixed) — peak von Mises stress 71.6 MPa, max deformation 0.0162 mm, axial reaction 5,271 N.
 - **Thermal analysis has not been done**: no hot-wall temperature, coolant pressure-drop, bolt preload/joint analysis, or mesh-convergence study yet.
