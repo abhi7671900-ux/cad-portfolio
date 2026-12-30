@@ -3,7 +3,7 @@
 **Abhishek J**, Bengaluru, India.
 B.Tech Mechanical Engineering, Christ University, Kengeri, Bengaluru (first year completed; currently on a gap year, returning June 2027).
 
-Contact: abhi7671900@gmail.com · [LinkedIn](https://www.linkedin.com/in/abhishek-j-2549a3241)
+Contact: [LinkedIn](https://www.linkedin.com/in/abhishek-j-2549a3241)
 
 The projects below are **CAD design studies** modelled in FreeCAD, with hand calculations, FEA where stated, and ASME Y14.5 drawing packages.
 
