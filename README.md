@@ -38,4 +38,5 @@ LOX/methane design basis, 30 bar (3.0 MPa) chamber pressure. Inconel 718 LPBF de
 - `5 kN Thrust Chamber Engineering Report.pdf` — full engineering report
 - `5 kN Thrust Chamber.FCStd` — chamber FreeCAD model
 - `Isogrid Payload Bracket Summary.pdf` — one-page bracket summary
+- `Isogrid Payload Bracket.FCStd` — bracket FreeCAD model
 - `README.md` — this file
