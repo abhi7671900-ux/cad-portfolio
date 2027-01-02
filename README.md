@@ -39,3 +39,12 @@ LOX/methane design basis, 30 bar (3.0 MPa) chamber pressure. Inconel 718 LPBF de
 - `Isogrid Payload Bracket Summary.pdf` — one-page bracket summary
 - `Isogrid Payload Bracket.FCStd` — bracket FreeCAD model
 - `README.md` — this file
+
+
+## F3-Style Electric Spaceframe
+
+FreeCAD spaceframe design study for an F3-style electric car, with a 138 cm wheelbase.
+
+- Structural assessment: mesh-converged FEM estimate. This is an engineering estimate for design study purposes, not a sign-off.
+- `F3_EV.FCStd` — FreeCAD spaceframe model
+- `F3_EV_Portfolio.pdf` — F3 EV portfolio
